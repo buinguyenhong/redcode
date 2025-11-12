@@ -1,0 +1,6 @@
+
+{
+  "name": "Hệ Thống Báo Động Code Bệnh Viện",
+  "description": "Một ứng dụng web dành cho các khoa phòng trong bệnh viện để kích hoạt và nhận các cảnh báo khẩn cấp 'Code Đỏ' và 'Code Xanh' theo thời gian thực. Hệ thống bao gồm đăng nhập theo khoa phòng và nhật ký cảnh báo toàn diện.",
+  "requestFramePermissions": []
+}
